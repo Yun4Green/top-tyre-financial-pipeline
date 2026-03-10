@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Outputs
+outputs/raw/*.jsonl
+outputs/raw/*.csv
+outputs/processed/*.csv
+outputs/processed/*.json
+outputs/excel/*.xlsx
+outputs/debug/*.xlsx
+outputs/logs/*.log
+
+# Local temp
+*.tmp

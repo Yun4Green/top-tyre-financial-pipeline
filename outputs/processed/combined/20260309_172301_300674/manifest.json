@@ -1,0 +1,57 @@
+{
+  "annual_timestamp": "20260309_172301_300657",
+  "quarterly_timestamp": "20260309_172301_300671",
+  "combined_timestamp": "20260309_172301_300674",
+  "annual_rows": 52490,
+  "quarterly_rows": 59970,
+  "combined_rows": 112460,
+  "annual_columns": [
+    "Index",
+    "Company",
+    "Type",
+    "Frequently",
+    "Metric",
+    "Metrics Index",
+    "Currency Index",
+    "Group Index",
+    "Year",
+    "Value",
+    "Quarter"
+  ],
+  "quarterly_columns": [
+    "Index",
+    "Company",
+    "Type",
+    "Frequently",
+    "Metric",
+    "Metrics Index",
+    "Currency Index",
+    "Group Index",
+    "Value",
+    "Year",
+    "Quarter"
+  ],
+  "combined_columns": [
+    "Index",
+    "Company",
+    "Type",
+    "Frequently",
+    "Metric",
+    "Metrics Index",
+    "Currency Index",
+    "Group Index",
+    "Year",
+    "Quarter",
+    "Value",
+    "Sign",
+    "Number",
+    "Value (USD in Millions)",
+    "Group"
+  ],
+  "paths": {
+    "annual_long_csv": "outputs/processed/annual/20260309_172301_300657/annual_long.csv",
+    "quarterly_long_csv": "outputs/processed/quarterly/20260309_172301_300671/quarterly_long.csv",
+    "combined_long_csv": "outputs/processed/combined/20260309_172301_300674/combined_long.csv",
+    "metric_dictionary_csv": "outputs/processed/combined/20260309_172301_300674/metric_dictionary.csv"
+  }
+}

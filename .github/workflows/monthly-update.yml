@@ -2,8 +2,8 @@ name: Monthly Data Refresh
 
 on:
   schedule:
-    # Runs at 02:00 UTC on day 1 of every month (10:00 Asia/Shanghai).
-    - cron: '0 2 1 * *'
+    # Runs at 02:00 UTC on day 15 of every month (10:00 Asia/Shanghai).
+    - cron: '0 2 15 * *'
   workflow_dispatch:
 
 permissions:

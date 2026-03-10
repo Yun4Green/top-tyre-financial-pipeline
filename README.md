@@ -110,7 +110,7 @@ bash scripts/init_git_and_push.sh <github_repo_url>
 
 已配置工作流：`.github/workflows/monthly-update.yml`
 
-- 调度：每月 1 日 `02:00 UTC`（北京时间 `10:00`）
+- 调度：每月 15 日 `02:00 UTC`（北京时间 `10:00`）
 - 流程：`check_update` 检测更新，有更新才触发爬取/清洗/导出
 - 结果：有变更时自动提交并推送到 `main`
 
@@ -226,7 +226,7 @@ bash scripts/init_git_and_push.sh <github_repo_url>
 
 Workflow configured at `.github/workflows/monthly-update.yml`.
 
-- Schedule: day 1 of every month at `02:00 UTC` (`10:00` Asia/Shanghai)
+- Schedule: day 15 of every month at `02:00 UTC` (`10:00` Asia/Shanghai)
 - Flow: run `check_update`; only scrape/transform/export when updates are detected
 - Result: auto-commit and push to `main` when files changed
 # top-tyre-financial-pipeline

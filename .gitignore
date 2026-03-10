@@ -15,6 +15,7 @@ venv/
 # Outputs
 outputs/raw/*.jsonl
 outputs/raw/*.csv
+outputs/raw/update_checks/
 outputs/processed/*.csv
 outputs/processed/*.json
 outputs/excel/*.xlsx
